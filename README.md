@@ -7,6 +7,9 @@ put them in front of real users, and keep them running.
 [LinkedIn](https://www.linkedin.com/in/atulsharmx/) ·
 atulshxrma04@gmail.com
 
+**Open to remote AI automation / Founder's Office internships.**
+Creator of [Internship-Automation](https://github.com/AtulSharmx/Internship-Automation) (138★) — a free Mac/Windows app that finds hiring startups and founder emails. I share my build journey as [@buildkrazy](https://www.instagram.com/buildkrazy/).
+
 ## In use right now
 
 | Product | What it does | Where it is |
@@ -29,7 +32,7 @@ atulshxrma04@gmail.com
 | Project | What it does | Where it is |
 |---|---|---|
 | [**HackRadar**](https://github.com/AtulSharmx/HackRadar) | One list of hackathons for Indian students. Eleven sources collected and deduped, community submissions, labels on the ones that look like scams, and deadline reminders. Expo app with a Python collector on Supabase. | Android app in testing |
-| [**My-Internship-Automation**](https://github.com/AtulSharmx/My-Internship-Automation) | Startup discovery and lead enrichment for my own internship search, driven from Telegram so I could run it from my phone. Python, Playwright, FastAPI. | Personal tool |
+| [**Internship-Automation**](https://github.com/AtulSharmx/Internship-Automation) | Startup discovery and lead enrichment for my own internship search, driven from Telegram so I could run it from my phone. Python, Playwright, FastAPI. | Personal tool |
 
 ## How I build
 
