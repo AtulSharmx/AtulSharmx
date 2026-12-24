@@ -8,13 +8,12 @@ put them in front of real users, and keep them running.
 atulshxrma04@gmail.com
 
 **Open to remote AI automation / Founder's Office internships.**
-Creator of [Internship-Automation](https://github.com/AtulSharmx/Internship-Automation) (138★) — a free Mac/Windows app that finds hiring startups and founder emails. I share my build journey as [@buildkrazy](https://www.instagram.com/buildkrazy/).
+Creator of [Internship-Automation](https://github.com/AtulSharmx/Internship-Automation) (138★) — a free Mac/Windows app that finds hiring startups and founder emails.
 
 ## In use right now
 
 | Product | What it does | Where it is |
 |---|---|---|
-| **Choorma à Chai** | Ordering system for a café in Sector 69, Gurugram. Menu, pickup tokens, delivery, UPI payments, a loyalty card, the counter screen the staff work from, and thermal receipt printing. | Running on real orders at the café. [Live](https://choorma-a-chai.onrender.com). Source private, client work. |
 | **Campus Connect** | App for SGT University students: clubs, notices, polls, Lost & Found, campus places, a teammate finder, and Ask Me, a helper that answers in English, Hindi or Hinglish from checked information only. Team of three, funded by ACIC SGT University. | [campusconnets.in](https://www.campusconnets.in), Android download live. Source private. Not an official SGT app. |
 
 ## Built for hackathons and internships
