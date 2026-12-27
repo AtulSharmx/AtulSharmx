@@ -8,7 +8,7 @@ put them in front of real users, and keep them running.
 atulshxrma04@gmail.com
 
 **Open to remote AI automation / Founder's Office internships.**
-Creator of [Internship-Automation](https://github.com/AtulSharmx/Internship-Automation) (138★) — a free Mac/Windows app that finds hiring startups and founder emails.
+Creator of [Internship-Automation](https://github.com/AtulSharmx/Internship-Automation) (146+★) — a free Mac/Windows app that finds hiring startups and founder emails.
 
 ## In use right now
 
