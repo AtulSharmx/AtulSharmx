@@ -13,6 +13,7 @@ real users, and keep fixing what they report until it just works.
 [![Portfolio](https://img.shields.io/badge/Portfolio-atulsharmx.netlify.app-111827?style=for-the-badge&logo=netlify&logoColor=white)](https://atulsharmx.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atulsharmx/)
 [![Email](https://img.shields.io/badge/Email-atulshxrma04@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:atulshxrma04@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-@buildwithatull-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/buildwithatull)
 
 <br>
 
@@ -50,7 +51,7 @@ a follow-up tracker, and one-click installers for both platforms.
 
 | Product | What it does | Where it is |
 |---|---|---|
-| **Campus Connect** | App for SGT University students — clubs, notices, polls, Lost & Found, campus places, a teammate finder, and *Ask Me*, a helper that answers in English, Hindi or Hinglish from checked information only. Built by a team of three, funded by ACIC SGT University. | [campusconnets.in](https://www.campusconnets.in) · Android live · Source private |
+| **Campus Connect** | App for SGT University students — clubs, notices, polls, Lost & Found, campus places, a teammate finder, and *Ask Me*, a helper that answers in English, Hindi or Hinglish from checked information only. Built by a team of three, funded by ACIC SGT University. | [campusconnets.in](https://www.campusconnets.in) · [Android APK](https://github.com/AtulSharmx/campus-connect-app) · [Source](https://github.com/AtulSharmx/Campus-Connect) |
 
 ## 🛠️ Tools I built because I needed them
 
@@ -65,7 +66,7 @@ a follow-up tracker, and one-click installers for both platforms.
 |---|---|---|
 | **KisanQ** <br>SIH 2026 · SIH26032 | Live queue position and weighing updates for farmers waiting at procurement centres, so they know whether to stay or come back tomorrow. | [Admin web live](https://kisanq-farmer.web.app) · [Android APK](https://github.com/AtulSharmx/kisanq-app) · Source private |
 | **ScholarSetu** <br>SIH 2026 · SIH26238 | All five Ministry of Tribal Affairs scholarships in one app, with a *"Kahan atka hai?"* tracker that shows a student exactly where their file is stuck. Expo app plus a staff web portal, Hindi and English. | [Live](https://scholarsetu-29cc1.web.app) · Source private |
-| [**RASAD**](https://github.com/AtulSharmx/RASAD) <br>SIH 2026 · SIH26251 | Predictive supply planning for Indian Army forward supply chains, built to work offline. Put together in two days. | Prototype |
+| **RASAD** <br>SIH 2026 · SIH26251 | Predictive supply planning for Indian Army forward supply chains, built to work offline. Put together in two days. | Prototype · Source private |
 | **SMS spam detector** | TF-IDF features and a Random Forest classifier in a small Flask app — paste a message, see the call. From my AICTE and IBM SkillsBuild ML internship. | Runs locally |
 | **Business analytics dashboard** | KPI tiles, lead funnel, quotation and deals pipelines, cash flow, and a drawer that drills into any figure on the page. Built during my IBM virtual internship. | [Live](https://internship-project-gamma-jet.vercel.app) |
 
